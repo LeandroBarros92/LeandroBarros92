@@ -1,16 +1,42 @@
-## Hi there 👋
+# 👋 Olá! Eu sou Leandro Barros
 
-<!--
-**LeandroBarros92/LeandroBarros92** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Análise e Desenvolvimento de Sistemas (ADS)  
+💻 Técnico em Tecnologia da Informação  
+🚀 Desenvolvedor em formação, sempre buscando aprender e evoluir.
 
-Here are some ideas to get you started:
+## 🛠️ Tecnologias e ferramentas
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- HTML5
+- CSS3
+- JavaScript
+- Node.js
+- MySQL
+- Git e GitHub
+- Visual Studio Code
+
+## 📚 Atualmente estudando
+
+- Lógica de programação e algoritmos.
+- Desenvolvimento Front-end.
+- Desenvolvimento Back-end com Node.js.
+- Programação Orientada a Objetos (POO).
+- Banco de dados relacionais e SQL.
+- Modelagem de banco de dados.
+- APIs REST e integração de sistemas.
+- Desenvolvimento Full Stack.
+- Estrutura de dados.
+- Boas práticas e organização de código.
+- Versionamento e gerenciamento de projetos com Git.
+
+## 💡 Projetos
+
+- **Plataforma de Serviços:** projeto em desenvolvimento para conectar clientes e prestadores de serviços.
+- **Sistema de Monitoramento de Câmeras:** projeto acadêmico de banco de dados, com documentação, levantamento de requisitos, modelo conceitual, DER, normalização e scripts SQL.
+
+## 🎯 Objetivo profissional
+
+Busco uma oportunidade de estágio na área de Tecnologia da Informação ou Desenvolvimento de Software, onde eu possa aplicar meus conhecimentos, adquirir experiência prática e continuar evoluindo profissionalmente.
+
+---
+
+⭐ Obrigado por visitar meu perfil!
